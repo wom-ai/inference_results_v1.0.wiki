@@ -1,9 +1,39 @@
+# closed/NVIDIA only
+## Manual
 
-## Build Docker
+### Docker
 * Base Docker Image
   * https://hub.docker.com/layers/nvidia/cuda/11.1-devel-ubuntu18.04/images/sha256-ff2bc2f5b13ebb93c050e1cb330d2e34bc677907aad0ddcbaa06f319f1547cab?context=explore
-
-
+* Build Docker
+  ```
+  make build_docker
+  ```
+* Make directory for data
+  ```
+  mkdir data
+  ```
+* Run Docker
+  ```
+  docker run --gpus all --rm -it \
+  -v /home/wom/work:/work \
+  -v /home/wom/work/inference_results_v1.0/closed/NVIDIA/data:/home \
+  -w /work/inference_results_v1.0/closed/NVIDIA \
+  --name test --net=host mlperf-inference:wom-latest
+  ```
+* In Docker
+  ```
+  $ make download_model # Downloads models and saves to $MLPERF_SCRATCH_PATH/models
+  $ make download_data # Downloads datasets and saves to $MLPERF_SCRATCH_PATH/data
+  $ make preprocess_data # Preprocess data and saves to $MLPERF_SCRATCH_PATH/preprocessed_data
+  ```
+  * generate trt engine
+    ```
+    make generate_engines RUN_ARGS="--benchmarks=ssd-mobilenet --scenarios=SingleStream"
+    ```
+  * harness
+    ```
+    make run_harness RUN_ARGS="--benchmarks=ssd-mobilenet --scenarios=SingleStream"
+    ```
 ## Platforms
 * Cuda compute capability Table
   * https://docs.nvidia.com/deeplearning/sdk/tensorrt-support-matrix/index.html#hardware-precision-matrix
