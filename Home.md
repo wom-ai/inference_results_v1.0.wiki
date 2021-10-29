@@ -52,8 +52,7 @@
 * Persistence Mode
   * https://forums.developer.nvidia.com/t/how-to-use-cli-to-set-memory-cpu-and-powerlimit-settings/56553
 
-### NVIDIA Geforce RTX 3080 Laptop GPU
-
+### NVIDIA Geforce RTX 3080 Laptop GPU [wiki](https://en.wikipedia.org/wiki/GeForce_30_series)
 ```
 /usr/local/cuda/samples# ./bin/x86_64/linux/release/deviceQuery
 ./bin/x86_64/linux/release/deviceQuery Starting...
@@ -104,4 +103,6 @@ deviceQuery, CUDA Driver = CUDART, CUDA Driver Version = 11.4, CUDA Runtime Vers
 Result = PASS
 ```
 
+### NVIDIA Geforce RTX 2080 Ti [wiki](https://en.wikipedia.org/wiki/GeForce_20_series)
 
+### NVIDIA Geforce GTX 1080 Ti [wiki](https://en.wikipedia.org/wiki/GeForce_10_series)
