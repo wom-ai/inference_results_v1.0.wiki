@@ -1,4 +1,4 @@
-### 2021-10-29
+## 2021-10-29
 ```
 # sh run_harness.sh 
 [2021-10-29 08:41:13,772 __init__.py:256 INFO] Running command: CUDA_VISIBILE_ORDER=PCI_BUS_ID nvidia-smi --query-gpu=gpu_name,pci.device_id,uuid --format=csv
