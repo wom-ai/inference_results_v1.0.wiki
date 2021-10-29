@@ -21,6 +21,9 @@
   --name test --net=host mlperf-inference:wom-latest
   ```
 * In Docker
+  ``` 
+  $ make build
+  ```
   ```
   $ make download_model # Downloads models and saves to $MLPERF_SCRATCH_PATH/models
   $ make download_data # Downloads datasets and saves to $MLPERF_SCRATCH_PATH/data
