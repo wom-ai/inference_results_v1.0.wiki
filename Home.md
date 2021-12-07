@@ -3,8 +3,8 @@
 * https://mlperf.org/inference-results/
 * https://github.com/mlperf/inference_results_v1.0/tree/master/closed/NVIDIA
 * Specification
-  * TRT6.0.1
-    * https://docs.nvidia.com/deeplearning/tensorrt/release-notes/tensorrt-6.html#rel_6-0-1
+  * TRT7.2.3
+    * https://docs.nvidia.com/deeplearning/tensorrt/release-notes/tensorrt-7.html#rel_7-2-3
 
 ## Manual
 
