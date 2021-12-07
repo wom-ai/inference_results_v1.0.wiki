@@ -3,7 +3,9 @@
 
 * Run `import_pb_to_tensorboard.py`
 ```sh
-$ python3 ./import_pb_to_tensorboard.py --model_dir ./ssd_mobilenet_v1_coco_2018_01_28/frozen_inference_graph.pb --log_dir ./ssd_mobilenet_v1_coco_2018_01_28/tensorboard/
+$ python3 ./import_pb_to_tensorboard.py \
+--model_dir ./ssd_mobilenet_v1_coco_2018_01_28/frozen_inference_graph.pb \
+--log_dir ./ssd_mobilenet_v1_coco_2018_01_28/tensorboard/
 2021-12-07 17:07:23.090698: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
 2021-12-07 17:07:23.112154: I tensorflow/core/platform/profile_utils/cpu_utils.cc:94] CPU Frequency: 3699850000 Hz
 2021-12-07 17:07:23.112597: I tensorflow/compiler/xla/service/service.cc:150] XLA service 0x3110f70 executing computations on platform Host. Devices:
