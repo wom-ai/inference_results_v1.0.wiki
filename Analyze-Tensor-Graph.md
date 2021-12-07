@@ -1,4 +1,8 @@
-### Use import_pb_to_tensorboard.py
+### Use [import_pb_to_tensorboard.py](https://github.com/stereoboy/tensorrt_tutorials/wiki/import_pb_to_tensorboard.py)
+* install tensorflow==1.13.1
+```sh
+$ python3 -m pip install tensorflow==1.13.1
+```
 * `import_pb_to_tensorboard.py`
 
 * Run `import_pb_to_tensorboard.py`
