@@ -5,6 +5,8 @@
 * Specification
   * TRT7.2.3
     * https://docs.nvidia.com/deeplearning/tensorrt/release-notes/tensorrt-7.html#rel_7-2-3
+    * Graphic Surgeon
+      * https://docs.nvidia.com/deeplearning/tensorrt/archives/tensorrt-723/api/python_api/graphsurgeon/graphsurgeon.html
   * tensorflow==1.13.1
 ## Manual
 
