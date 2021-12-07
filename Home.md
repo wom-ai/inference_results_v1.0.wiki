@@ -15,19 +15,6 @@
   * https://hub.docker.com/layers/nvidia/cuda/11.1-devel-ubuntu18.04/images/sha256-ff2bc2f5b13ebb93c050e1cb330d2e34bc677907aad0ddcbaa06f319f1547cab?context=explore
 * Edit Makefile
 ```diff
-diff --git a/closed/NVIDIA/Makefile b/closed/NVIDIA/Makefile
-index e7647663..be73bc26 100644
---- a/closed/NVIDIA/Makefile
-+++ b/closed/NVIDIA/Makefile
-@@ -40,7 +40,7 @@ ifndef DOCKER_TAG
- endif
- DOCKER_BUILDKIT ?= 1
- 
--DOCKER_NAME := mlperf-inference-$(DOCKER_TAG)
-+DOCKER_NAME := mlperf-inference-v1.0-$(DOCKER_TAG)
- 
- PROJECT_ROOT := $(shell pwd)
- BUILD_DIR    := $(PROJECT_ROOT)/build
 ```
 * Build Docker
   ```
