@@ -32,6 +32,13 @@
   -w /work/inference_results_v1.0/closed/NVIDIA \
   --name test --net=host mlperf-inference:wom-latest
   ```
+  ```
+  docker run --gpus '"device=0"' --rm -it \
+  -v /home/rofox/work:/work \
+  -v /home/rofox/work/mlperf/inference_results_v1.0/closed/NVIDIA/data:/home \
+  -w /work/mlperf/inference_results_v1.0/closed/NVIDIA \
+  --name test --net=host mlperf-inference:rofox-latest
+  ```
 * In Docker
   ``` 
   $ make build
