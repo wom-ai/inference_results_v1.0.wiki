@@ -5,7 +5,7 @@
 * Specification
   * TRT7.2.3
     * https://docs.nvidia.com/deeplearning/tensorrt/release-notes/tensorrt-7.html#rel_7-2-3
-
+  * tensorflow==1.13.1
 ## Manual
 
 ### Docker
