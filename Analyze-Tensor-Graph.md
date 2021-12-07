@@ -1,10 +1,8 @@
-### Use [import_pb_to_tensorboard.py](https://github.com/stereoboy/tensorrt_tutorials/wiki/import_pb_to_tensorboard.py)
-* install tensorflow==1.13.1
+## Use [import_pb_to_tensorboard.py](https://github.com/stereoboy/tensorrt_tutorials/wiki/import_pb_to_tensorboard.py)
+* install `tensorflow==1.13.1`
 ```sh
 $ python3 -m pip install tensorflow==1.13.1
 ```
-* `import_pb_to_tensorboard.py`
-
 * Run `import_pb_to_tensorboard.py`
 ```sh
 $ python3 ./import_pb_to_tensorboard.py \
@@ -24,3 +22,7 @@ Model Imported. Visualize by running: tensorboard --logdir=./ssd_mobilenet_v1_co
 $ tensorboard --logdir ./ssd_mobilenet_v1_coco_2018_01_28/tensorboard/
 TensorBoard 1.13.1 at http://rofox-home-desktop:6006 (Press CTRL+C to quit)
 ```
+
+* Open `chrome-browser` with `http://rofox-home-desktop:6006`
+
+## 
