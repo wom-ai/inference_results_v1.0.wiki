@@ -14,8 +14,8 @@
 * Base Docker Image
   * https://hub.docker.com/layers/nvidia/cuda/11.1-devel-ubuntu18.04/images/sha256-ff2bc2f5b13ebb93c050e1cb330d2e34bc677907aad0ddcbaa06f319f1547cab?context=explore
 * Edit Makefile
-```diff
-```
+  ```diff
+  ```
 * Build Docker
   ```
   make build_docker
