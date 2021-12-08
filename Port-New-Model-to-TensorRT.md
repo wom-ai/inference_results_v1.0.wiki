@@ -151,7 +151,23 @@ DEBUG [/usr/local/lib/python3.6/dist-packages/uff/converters/tensorflow/converte
 No. nodes: 263
 ```
 ### Input Order Match
-* `inputOrder` should be matched to `BoxPredictor_0/BoxEncodingPredictor`, `BoxPredictor_0/ClassPredictor`, `concat_priorbox`
+* `Postprocessor`'s `inputOrder` should be matched to `BoxPredictor_0/BoxEncodingPredictor`, `BoxPredictor_0/ClassPredictor`, `concat_priorbox`
+```python
+Postprocessor = gs.create_plugin_node(name="Postprocessor", op="NMS_OPT_TRT",
+                                      shareLocation=1,
+                                      varianceEncodedInTarget=0,
+                                      backgroundLabelId=0,
+                                      confidenceThreshold=0.3,
+                                      nmsThreshold=0.6,
+                                      topK=100,
+                                      keepTopK=100,
+                                      numClasses=91,
+                                      inputOrder=[0, 7, 6],
+                                      confSigmoid=1,
+                                      confSoftmax=0,
+                                      isNormalized=1,
+                                      numLayers=6)
+```
 ```log
 [name: "Postprocessor"
 op: "NMS_OPT_TRT"
@@ -169,23 +185,6 @@ input: "BoxPredictor_3/ClassPredictor/BiasAdd"
 input: "BoxPredictor_4/ClassPredictor/BiasAdd"
 input: "BoxPredictor_5/ClassPredictor/BiasAdd"
 ```
-
-```python
-Postprocessor = gs.create_plugin_node(name="Postprocessor", op="NMS_OPT_TRT",
-                                      shareLocation=1,
-                                      varianceEncodedInTarget=0,
-                                      backgroundLabelId=0,
-                                      confidenceThreshold=0.3,
-                                      nmsThreshold=0.6,
-                                      topK=100,
-                                      keepTopK=100,
-                                      numClasses=91,
-                                      inputOrder=[0, 7, 6],
-                                      confSigmoid=1,
-                                      confSoftmax=0,
-                                      isNormalized=1,
-                                      numLayers=6)
-```
 * NMS input organization check the number `6` in `range(6)`and `7` in `nms_layer.set_input(i + 7, tensor)`
 ```python
     def postprocess(self, replace_relu6=False):
@@ -197,4 +196,25 @@ Postprocessor = gs.create_plugin_node(name="Postprocessor", op="NMS_OPT_TRT",
             tensor = mergeLocConfConv(self.network, i)
             nms_layer.set_input(i, tensor)
             nms_layer.set_input(i + 7, tensor)
+```
+
+### `code/ssd-mobilenet/tensorrt/SSDMobileNet_for_ssd_mobilenet_v2_coco_2018_03_29.py`
+* `Postprocessor`'s `inputOrder` is `BoxPredictor_0/BoxEncodingPredictor`=6, `BoxPredictor_0/ClassPredictor`=0, `concat_priorbox`=12
+```log
+[name: "Postprocessor"
+op: "NMS_OPT_TRT"
+input: "BoxPredictor_0/ClassPredictor/BiasAdd"
+input: "BoxPredictor_1/ClassPredictor/BiasAdd"
+input: "BoxPredictor_2/ClassPredictor/BiasAdd"
+input: "BoxPredictor_3/ClassPredictor/BiasAdd"
+input: "BoxPredictor_4/ClassPredictor/BiasAdd"
+input: "BoxPredictor_5/ClassPredictor/BiasAdd"
+input: "BoxPredictor_0/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_1/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_2/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_3/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_4/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_5/BoxEncodingPredictor/BiasAdd"
+input: "concat_priorbox"
+```
 ```
