@@ -150,3 +150,38 @@ Converting MultipleGridAnchorGenerator as custom op: GridAnchor_TRT
 DEBUG [/usr/local/lib/python3.6/dist-packages/uff/converters/tensorflow/converter.py:143] Marking ['Postprocessor'] as outputs
 No. nodes: 263
 ```
+* `inputOrder` should be matched to `BoxPredictor_0/BoxEncodingPredictor`, `BoxPredictor_0/ClassPredictor`, `concat_priorbox`
+```log
+[name: "Postprocessor"
+op: "NMS_OPT_TRT"
+input: "BoxPredictor_0/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_1/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_2/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_3/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_4/BoxEncodingPredictor/BiasAdd"
+input: "BoxPredictor_5/BoxEncodingPredictor/BiasAdd"
+input: "concat_priorbox"
+input: "BoxPredictor_0/ClassPredictor/BiasAdd"
+input: "BoxPredictor_1/ClassPredictor/BiasAdd"
+input: "BoxPredictor_2/ClassPredictor/BiasAdd"
+input: "BoxPredictor_3/ClassPredictor/BiasAdd"
+input: "BoxPredictor_4/ClassPredictor/BiasAdd"
+input: "BoxPredictor_5/ClassPredictor/BiasAdd"
+```
+
+```python
+Postprocessor = gs.create_plugin_node(name="Postprocessor", op="NMS_OPT_TRT",
+                                      shareLocation=1,
+                                      varianceEncodedInTarget=0,
+                                      backgroundLabelId=0,
+                                      confidenceThreshold=0.3,
+                                      nmsThreshold=0.6,
+                                      topK=100,
+                                      keepTopK=100,
+                                      numClasses=91,
+                                      inputOrder=[0, 7, 6],
+                                      confSigmoid=1,
+                                      confSoftmax=0,
+                                      isNormalized=1,
+                                      numLayers=6)
+```
