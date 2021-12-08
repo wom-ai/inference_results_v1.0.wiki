@@ -150,6 +150,7 @@ Converting MultipleGridAnchorGenerator as custom op: GridAnchor_TRT
 DEBUG [/usr/local/lib/python3.6/dist-packages/uff/converters/tensorflow/converter.py:143] Marking ['Postprocessor'] as outputs
 No. nodes: 263
 ```
+### Input Order Match
 * `inputOrder` should be matched to `BoxPredictor_0/BoxEncodingPredictor`, `BoxPredictor_0/ClassPredictor`, `concat_priorbox`
 ```log
 [name: "Postprocessor"
@@ -184,4 +185,16 @@ Postprocessor = gs.create_plugin_node(name="Postprocessor", op="NMS_OPT_TRT",
                                       confSoftmax=0,
                                       isNormalized=1,
                                       numLayers=6)
+```
+* NMS input organization check the number `6` in `range(6)`and `7` in `nms_layer.set_input(i + 7, tensor)`
+```python
+    def postprocess(self, replace_relu6=False):
+
+        ...
+
+        # Connect NMS input to manually merged convolution layer
+        for i in range(0, 6):
+            tensor = mergeLocConfConv(self.network, i)
+            nms_layer.set_input(i, tensor)
+            nms_layer.set_input(i + 7, tensor)
 ```
