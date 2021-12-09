@@ -2,7 +2,7 @@
 ### [[Port New Model to TensorRT]]
 * [[Analyze Tensor Graph]]
 ### [[Performance Test]]
-* SSD-Small SSD MobilenetV1
+* SSD-Small SSDMobilenetV1
   * [[Xavier]]
     * [[Xavier SSD-Small SingleStream]]
   * [[GeforceRTX3080LaptopGPU]]
