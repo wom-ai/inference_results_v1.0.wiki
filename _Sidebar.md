@@ -7,7 +7,7 @@
     * [[Xavier SSD-Small SingleStream]]
   * [[GeforceRTX3080LaptopGPU]]
   * [[GeforceRTX2080Ti]]
-  * [[GeforceGTX1080Ti]]
+  * [[GeforceGTX1080Tix1]]
 * SSD-Small SSDMobilenetV2
   * [[Xavier SSDMobilenetV2]]
   * [[GeforceRTX3080LaptopGPU SSDMobilenetV2]]
