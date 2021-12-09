@@ -1,7 +1,6 @@
 ## 2021-12-09
 ### INT CHW4 Performance Only
 ```bash
-'./build/engines/GeForceGTX1080Tix1/ssd-mobilenet/SingleStream/ssd-mobilenet-ssd_mobilenet_v2_coco_2018_03_29-SingleStreamB1-gpu-b1-int8.default.plan' -> './build/engines/GeForceGTX1080Tix1/ssd-mobilenet/SingleStream/ssd-mobilenet-SingleStream-gpu-b1-int8.default.plan'
 [2021-12-09 12:12:25,125 __init__.py:255 INFO] Running command: CUDA_VISIBILE_ORDER=PCI_BUS_ID nvidia-smi --query-gpu=gpu_name,pci.device_id,uuid --format=csv
 [2021-12-09 12:12:25,135 main.py:701 INFO] Detected System ID: GeForceGTX1080Tix1
 [2021-12-09 12:12:25,138 main.py:529 INFO] Using config files: configs/ssd-mobilenet/SingleStream/config.json
@@ -122,6 +121,8 @@ GeForceGTX1080Tix1_TRT-default-SingleStream:
 GeForceGTX1080Tix1_TRT-default-SingleStream:
     ssd-mobilenet: No accuracy results in PerformanceOnly mode.
 
+Hostname: rofox-home-desktop
+Elapsed Time: 609 seconds
 ```
 ### INT CHW4 Accuracy Only
 ```bash
