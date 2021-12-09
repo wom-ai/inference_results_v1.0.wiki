@@ -2,9 +2,14 @@
 ### [[Port New Model to TensorRT]]
 * [[Analyze Tensor Graph]]
 ### [[Performance Test]]
-* SSD-Small (MobilenetV1)
+* SSD-Small SSD MobilenetV1
   * [[Xavier]]
     * [[Xavier SSD-Small SingleStream]]
   * [[GeforceRTX3080LaptopGPU]]
   * [[GeforceRTX2080Ti]]
   * [[GeforceGTX1080Ti]]
+* SSD-Small SSDMobilenetV2
+  * [[Xavier SSDMobilenetV2]]
+  * [[GeforceRTX3080LaptopGPU SSDMobilenetV2]]
+  * [[GeforceRTX2080Ti SSDMobilenetV2]]
+  * [[GeforceGTX1080Ti SSDMobilenetV2]]
