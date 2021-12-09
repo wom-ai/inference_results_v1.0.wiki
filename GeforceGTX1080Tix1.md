@@ -126,6 +126,7 @@ GeForceGTX1080Tix1_TRT-default-SingleStream:
 GeForceGTX1080Tix1_TRT-default-SingleStream:
     ssd-mobilenet: No accuracy results in PerformanceOnly mode.
 
+Hostname: rofox-home-desktop
 Elapsed Time: 608 seconds
 [2021-12-09 12:36:18,978 __init__.py:255 INFO] Running command: CUDA_VISIBILE_ORDER=PCI_BUS_ID nvidia-smi --query-gpu=gpu_name,pci.device_id,uuid --format=csv
 [2021-12-09 12:36:18,988 main.py:701 INFO] Detected System ID: GeForceGTX1080Tix1
