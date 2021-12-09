@@ -8,12 +8,12 @@
     * Graphic Surgeon
       * https://docs.nvidia.com/deeplearning/tensorrt/archives/tensorrt-723/api/python_api/graphsurgeon/graphsurgeon.html
   * tensorflow==1.13.1
-## Manual
+# Manual
 * set `stereroboy` branch
   ```
   $ git checkout stereoboy
   ```
-### Docker
+## Docker
 * Base Docker Image
   * https://hub.docker.com/layers/nvidia/cuda/11.1-devel-ubuntu18.04/images/sha256-ff2bc2f5b13ebb93c050e1cb330d2e34bc677907aad0ddcbaa06f319f1547cab?context=explore
 * Edit Makefile
@@ -59,7 +59,7 @@
     ```
     make run_harness RUN_ARGS="--benchmarks=ssd-mobilenet --scenarios=SingleStream"
     ```
-## Platforms
+# Platforms
 * Cuda compute capability Table
   * https://docs.nvidia.com/deeplearning/sdk/tensorrt-support-matrix/index.html#hardware-precision-matrix
 
@@ -74,7 +74,7 @@
 * Persistence Mode
   * https://forums.developer.nvidia.com/t/how-to-use-cli-to-set-memory-cpu-and-powerlimit-settings/56553
 
-### NVIDIA Geforce RTX 3080 Laptop GPU [wiki](https://en.wikipedia.org/wiki/GeForce_30_series)
+## NVIDIA Geforce RTX 3080 Laptop GPU [wiki](https://en.wikipedia.org/wiki/GeForce_30_series)
 ```
 /usr/local/cuda/samples# ./bin/x86_64/linux/release/deviceQuery
 ./bin/x86_64/linux/release/deviceQuery Starting...
@@ -125,6 +125,6 @@ deviceQuery, CUDA Driver = CUDART, CUDA Driver Version = 11.4, CUDA Runtime Vers
 Result = PASS
 ```
 
-### NVIDIA Geforce RTX 2080 Ti [wiki](https://en.wikipedia.org/wiki/GeForce_20_series)
+## NVIDIA Geforce RTX 2080 Ti [wiki](https://en.wikipedia.org/wiki/GeForce_20_series)
 
-### NVIDIA Geforce GTX 1080 Ti [wiki](https://en.wikipedia.org/wiki/GeForce_10_series)
+## NVIDIA Geforce GTX 1080 Ti [wiki](https://en.wikipedia.org/wiki/GeForce_10_series)
