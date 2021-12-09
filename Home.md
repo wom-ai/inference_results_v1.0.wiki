@@ -59,6 +59,15 @@
     ```
     make run_harness RUN_ARGS="--benchmarks=ssd-mobilenet --scenarios=SingleStream"
     ```
+### Scripts
+* generate trt engine
+  ```bash
+  $ bash generate_engines.sh
+  ```
+* harness
+  ```bash
+  $ bash run_harness.sh
+  ```
 # Platforms
 * Cuda compute capability Table
   * https://docs.nvidia.com/deeplearning/sdk/tensorrt-support-matrix/index.html#hardware-precision-matrix
