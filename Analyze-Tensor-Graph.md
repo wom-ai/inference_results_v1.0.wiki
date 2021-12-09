@@ -1,4 +1,7 @@
-## Use [import_pb_to_tensorboard.py](https://github.com/stereoboy/tensorrt_tutorials/wiki/import_pb_to_tensorboard.py)
+# Use [import_pb_to_tensorboard.py](https://github.com/stereoboy/tensorrt_tutorials/wiki/import_pb_to_tensorboard.py)
+## References
+* https://aciddust.github.io/blog/post/Tensorflow-pb%ED%8C%8C%EC%9D%BC-TensorBoard%EC%97%90-%EC%98%AC%EB%A6%AC%EA%B8%B0/
+## Manual
 * install `tensorflow==1.13.1`
 ```sh
 $ python3 -m pip install tensorflow==1.13.1
