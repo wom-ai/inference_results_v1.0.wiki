@@ -5,8 +5,8 @@
 * SSD-Small SSDMobilenetV1
   * [[Xavier]]
     * [[Xavier SSD-Small SingleStream]]
-  * [[GeForceRTX3080LaptopGPU]]
-  * [[GeForceRTX2080Ti]]
+  * [[GeForceRTX3080LaptopGPUx1]]
+  * [[GeForceRTX2080Tix1]]
   * [[GeForceGTX1080Tix1]]
 * SSD-Small SSDMobilenetV2
   * [[Xavier SSDMobilenetV2]]
