@@ -42,6 +42,9 @@
   -w /work/mlperf/inference_results_v1.0/closed/NVIDIA \
   --name test --net=host mlperf-inference:rofox-latest
   ```
+  ```
+  docker exec -it test /bin/bash
+  ```
 * In Docker
   ``` 
   $ make build
