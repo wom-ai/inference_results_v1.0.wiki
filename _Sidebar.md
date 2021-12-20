@@ -11,8 +11,13 @@
 * SSD-Small SSDMobilenetV2
   * [[Xavier SSDMobilenetV2]]
   * [[GeForceRTX3080LaptopGPU SSDMobilenetV2]]
-  * [[GeForceRTX2080Ti SSDMobilenetV2]]
+  * [[GeForceRTX2080Tix1 SSDMobilenetV2]]
   * [[GeForceGTX1080Tix1 SSDMobilenetV2]]
+* SSD-Small SSDInceptionV2
+  * [[Xavier SSDInceptionV2]]
+  * [[GeForceRTX3080LaptopGPU SSDInceptionV2]]
+  * [[GeforceRTX2080Tix1 SSDInceptionV2]]
+  * [[GeforceGTX1080Tix1 SSDInceptionV2]]
 ------------------------------------------------------------
 * [[SSD-Small SSDLiteBallMobilenetV2]]
   * [[Xavier SSDLiteBallMobilenetV2]]
