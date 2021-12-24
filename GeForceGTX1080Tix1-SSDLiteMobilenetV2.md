@@ -1,5 +1,6 @@
 ## 2021-12-22
 ### INT CHW4 Performance Only
+[Result](https://github.com/wom-ai/inference_results_v1.0/blob/stereoboy/closed/NVIDIA/logs/GeForceGTX1080Tix1/ssdlite_mobilenet_v2_coco_2018_05_09_B1_20211222_092407.log)
 ```bash
 [2021-12-22 09:24:07,698 __init__.py:255 INFO] Running command: CUDA_VISIBILE_ORDER=PCI_BUS_ID nvidia-smi --query-gpu=gpu_name,pci.device_id,uuid --format=csv
 [2021-12-22 09:24:07,708 main.py:701 INFO] Detected System ID: GeForceGTX1080Tix1
@@ -126,6 +127,7 @@ Elapsed Time: 608 seconds
 
 ```
 ### INT CHW4 Accuracy Only
+[Result](https://github.com/wom-ai/inference_results_v1.0/blob/stereoboy/closed/NVIDIA/logs/GeForceGTX1080Tix1/ssdlite_mobilenet_v2_coco_2018_05_09_AC_20211222_092407.log)
 ```bash
 [2021-12-22 09:34:15,659 __init__.py:255 INFO] Running command: CUDA_VISIBILE_ORDER=PCI_BUS_ID nvidia-smi --query-gpu=gpu_name,pci.device_id,uuid --format=csv
 [2021-12-22 09:34:15,669 main.py:701 INFO] Detected System ID: GeForceGTX1080Tix1
