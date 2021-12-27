@@ -1,14 +1,20 @@
 ### Overall
 
-## SSDMobilenetV1
+## SSDMobilenetV1 (ssd_mobilenet_v1_coco_2018_01_28)
 
 |     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
 | --- | --- | --- | --- | --- |
 | TRT6.0.1(v0.5) | none (none ms) | 1456.14 (0.68 ms) | 842.59 (1.186 ms)    | 664.36 (1.505 ms)|
 | TRT7.2.3(v1.0 this) | 3714.70 ( 0.269 ms) | 2237.40 (0.446 ms) | 1241.36 (0.805 ms)    | 963.66 (1.037 ms)|
 
+### SSDMobilenetV2 (ssd_mobilenet_v2_coco_2018_03_29)
 
-### SSDLiteMobilenetV2
+|     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
+| --- | --- | --- | --- | --- |
+| TRT6.0.1(v0.5) | none (none ms) | 667.89 (1.497 ms) | 514.85 (1.942 ms)    | X ( X ms)|
+| TRT7.2.3(v1.0 this) | - ( - ms) | - (- ms) | - (- ms)    | X (X ms)|
+
+### SSDLiteMobilenetV2 (ssdlite_mobilenet_v2_coco_2018_05_09)
 
 |     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
 | --- | --- | --- | --- | --- |
