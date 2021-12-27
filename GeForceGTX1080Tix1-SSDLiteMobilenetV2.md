@@ -1,3 +1,11 @@
+## 2021-12-27
+### INT8 CHW4 Performance Only (C++)
+* [ssdlite_mobilenet_v2_coco_2018_05_09_AC_20211227_084247.log](https://github.com/wom-ai/inference_results_v1.0/blob/stereoboy/closed/NVIDIA/logs/GeForceGTX1080Tix1/ssdlite_mobilenet_v2_coco_2018_05_09_AC_20211227_084247.log)
+
+### INT8 CHW4 Accuracy Only (C++)
+* [ssdlite_mobilenet_v2_coco_2018_05_09_AC_20211227_084247.log](https://github.com/wom-ai/inference_results_v1.0/blob/stereoboy/closed/NVIDIA/logs/GeForceGTX1080Tix1/ssdlite_mobilenet_v2_coco_2018_05_09_AC_20211227_084247.log)
+
+
 ## 2021-12-22
 ### INT CHW4 Performance Only
 [Result](https://github.com/wom-ai/inference_results_v1.0/blob/stereoboy/closed/NVIDIA/logs/GeForceGTX1080Tix1/ssdlite_mobilenet_v2_coco_2018_05_09_B1_20211222_092407.log)
