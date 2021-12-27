@@ -12,7 +12,7 @@
 |     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
 | --- | --- | --- | --- | --- |
 | TRT6.0.1(v0.5) | none (none ms) | 667.89 (1.497 ms) | 514.85 (1.942 ms)    | X ( X ms)|
-| TRT7.2.3(v1.0 this) | - ( - ms) | - (- ms) | - (- ms)    | X (X ms)|
+| TRT7.2.3(v1.0 this) | - ( - ms) | 1105.58 (0.904 ms) | - (- ms)    | X (X ms)|
 
 ### SSDLiteMobilenetV2 (ssdlite_mobilenet_v2_coco_2018_05_09)
 
