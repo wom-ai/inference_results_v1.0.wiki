@@ -4,6 +4,7 @@
 * https://github.com/mlperf/inference_results_v1.0/tree/master/closed/NVIDIA
 * Specification
   * TRT7.2.3
+    * https://docs.nvidia.com/deeplearning/tensorrt/archives/index.html#trt_7
     * https://docs.nvidia.com/deeplearning/tensorrt/release-notes/tensorrt-7.html#rel_7-2-3
     * Graphic Surgeon
       * https://docs.nvidia.com/deeplearning/tensorrt/archives/tensorrt-723/api/python_api/graphsurgeon/graphsurgeon.html
