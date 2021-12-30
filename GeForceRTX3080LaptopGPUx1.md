@@ -1,3 +1,11 @@
+## 2021-12-30
+### INT8 CHW4 Performance Only (C++)
+* [ssd_mobilenet_v1_coco_2018_01_28_B1_20211230_092318.log](https://github.com/wom-ai/inference_results_v1.0/blob/stereoboy/closed/NVIDIA/logs/GeForceRTX3080Laptopx1/ssd_mobilenet_v1_coco_2018_01_28_B1_20211230_092318.log)
+
+### INT8 CHW4 Accuracy Only (C++)
+* [ssd_mobilenet_v1_coco_2018_01_28_AC_20211230_092318.log](https://github.com/wom-ai/inference_results_v1.0/blob/stereoboy/closed/NVIDIA/logs/GeForceRTX3080Laptopx1/ssd_mobilenet_v1_coco_2018_01_28_AC_20211230_092318.log)
+
+
 ## 2021-10-29
 ```
 # sh run_harness.sh 
