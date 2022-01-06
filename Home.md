@@ -9,6 +9,10 @@
     * Graphic Surgeon
       * https://docs.nvidia.com/deeplearning/tensorrt/archives/tensorrt-723/api/python_api/graphsurgeon/graphsurgeon.html
   * tensorflow==1.13.1
+* DEVELOPER BLOG: Extending NVIDIA Performance Leadership with MLPerf Inference 1.0 Results
+  * https://developer.nvidia.com/blog/extending-nvidia-performance-leadership-with-mlperf-inference-1-0-results/
+     ![](https://developer-blogs.nvidia.com/wp-content/uploads/2021/04/edge-scenario-mlperf-1.png)
+
 # Manual
 * set `stereroboy` branch
   ```
