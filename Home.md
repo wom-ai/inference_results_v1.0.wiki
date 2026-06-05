@@ -1,4 +1,8 @@
 # closed/NVIDIA only
+
+## Models
+* https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf1_detection_zoo.md
+
 ## MLPerf5.0 for NVIDIA
 * https://mlperf.org/inference-results/
 * https://github.com/mlperf/inference_results_v1.0/tree/master/closed/NVIDIA
