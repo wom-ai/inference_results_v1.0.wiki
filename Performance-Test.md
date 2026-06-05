@@ -26,7 +26,7 @@
 |     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
 | --- | --- | --- | --- | --- |
 | TRT6.0.1(v0.5) | X (X ms) | X (X ms) | X (X ms)    | X ( X ms)|
-| TRT7.2.3(v1.0 this) | X ( X ms) | X (X ms) | 620.78 ( ms)    | X (X ms)|
+| TRT7.2.3(v1.0 this) | X ( X ms) | X (X ms) | 620.78 (1.610 ms)    | X (X ms)|
 
 
 ### SSDInceptionV2 (ssd_inception_v2_coco_2018_01_28)
