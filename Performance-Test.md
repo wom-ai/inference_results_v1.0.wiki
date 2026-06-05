@@ -13,14 +13,14 @@
 
 |     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
 | --- | --- | --- | --- | --- |
-| TRT6.0.1(v0.5) | none (none ms) | 667.89 (1.497 ms) | 514.85 (1.942 ms)    | X ( X ms)|
+| TRT6.0.1(v0.5) | none (none ms) | 667.89 (1.497 ms) | 514.85 (1.942 ms)    | 285.04 (3.508 ms) |
 | TRT7.2.3(v1.0 this) | 1998.16 ( 0.500 ms) | 1105.58 (0.904 ms) | 718.13 (1.392 ms)    | X (X ms)|
 
 ### SSDLiteMobilenetV2 (ssdlite_mobilenet_v2_coco_2018_05_09)
 
 |     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
 | --- | --- | --- | --- | --- |
-| TRT6.0.1(v0.5) | none (none ms) | 1087.70 (0.919 ms) | 733.56 (1.363 ms)    | X ( X ms)|
+| TRT6.0.1(v0.5) | none (none ms) | 1087.70 (0.919 ms) | 733.56 (1.363 ms)    | 487.60 (2.050 ms) |
 | TRT7.2.3(v1.0 this) | 2231.29 ( 0.448 ms) | 1394.88 (0.716 ms) | 908.34 (1.100 ms)    | X (X ms)|
 
 ### SSDLiteMobilenetV3 (ssd_mobilenet_v3_large_coco_2020_01_14)
