@@ -2,6 +2,13 @@
 
 * TRT6.0.1(v0.5): https://github.com/wom-ai/inference_results_v0.5/wiki/Performance-Test
 
+### SSDInceptionV2 (ssd_inception_v2_coco_2018_01_28)
+
+|     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
+| --- | --- | --- | --- | --- |
+| TRT6.0.1(v0.5) | none (none ms) | 500.89 (1.996 ms) | 385.31 (2.595 ms)    | 195.40 (5.117 ms)|
+| TRT7.2.3(v1.0 this) | 1313.02 ( 0.761 ms) | 714.14 (1.400 ms) | 498.24 (2.007 ms)    | X (X ms)|
+
 ## SSDMobilenetV1 (ssd_mobilenet_v1_coco_2018_01_28)
 
 |     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
@@ -30,10 +37,3 @@
 | TRT6.0.1(v0.5) | X (X ms) | X (X ms) | X (X ms)    | X ( X ms)|
 | TRT7.2.3(v1.0 this) | X ( X ms) | X (X ms) | 620.78 (1.610 ms)    | X (X ms)|
 
-
-### SSDInceptionV2 (ssd_inception_v2_coco_2018_01_28)
-
-|     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
-| --- | --- | --- | --- | --- |
-| TRT6.0.1(v0.5) | none (none ms) | 500.89 (1.996 ms) | 385.31 (2.595 ms)    | 195.40 (5.117 ms)|
-| TRT7.2.3(v1.0 this) | 1313.02 ( 0.761 ms) | 714.14 (1.400 ms) | 498.24 (2.007 ms)    | X (X ms)|
