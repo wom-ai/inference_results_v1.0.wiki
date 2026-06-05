@@ -35,5 +35,5 @@
 
 |     | GeforceRTX3080Laptop | GeforceRTX2080Ti | GeforceRTX1080Ti | Xavier |
 | --- | --- | --- | --- | --- |
-| TRT6.0.1(v0.5) | none (none ms) | 500.89 (1.996 ms) | 385.31 (2.595 ms)    | X ( X ms)|
+| TRT6.0.1(v0.5) | none (none ms) | 500.89 (1.996 ms) | 385.31 (2.595 ms)    | 195.40 (5.117 ms)|
 | TRT7.2.3(v1.0 this) | 1313.02 ( 0.761 ms) | 714.14 (1.400 ms) | 498.24 (2.007 ms)    | X (X ms)|
